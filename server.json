@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "build.hyperdrive/radar",
+  "title": "Radar — App Store Opportunity Intelligence",
+  "description": "Live US App Store Meltdown Index & Thin-SERP Finder: review revolts, weak SERPs, and ASO packs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://radar.hyperdrive.build/",
+  "repository": {
+    "url": "https://github.com/hyperdrive-build/radar-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://radar.hyperdrive.build/mcp"
+    }
+  ]
+}
