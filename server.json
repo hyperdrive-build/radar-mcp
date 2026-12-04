@@ -3,7 +3,7 @@
   "name": "build.hyperdrive/radar",
   "title": "Radar — App Store Opportunity Intelligence",
   "description": "Live US App Store Meltdown Index & Thin-SERP Finder: review revolts, weak SERPs, and ASO packs.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://radar.hyperdrive.build/",
   "repository": {
     "url": "https://github.com/hyperdrive-build/radar-mcp",
