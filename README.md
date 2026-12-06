@@ -1,24 +1,24 @@
-# Radar MCP — App Store Opportunity Intelligence
+# Radar MCP — App Store Intelligence & Review Monitor
 
-Live US App Store Meltdown Index & Thin-SERP Finder for coding agents (**Claude Code**, **Codex**, **Cursor**, **Antigravity**, and any MCP client), built by **[Hyperdrive](https://hyperdrive.build/)**.
+Live US App Store review meltdown tracker, keyword competition scanner, and ASO intelligence for coding agents (**Claude Code**, **Codex**, **Cursor**, **Antigravity**, and any MCP client), built by **[Hyperdrive](https://hyperdrive.build/)**.
 
-- **Web Index:** [radar.hyperdrive.build](https://radar.hyperdrive.build/)
-- **Streamable HTTP MCP Endpoint:** `https://radar.hyperdrive.build/mcp`
+- **Web Index:** [appstoreradar.com](https://appstoreradar.com/)
+- **Streamable HTTP MCP Endpoint:** `https://appstoreradar.com/mcp`
 - **Official MCP Registry:** `build.hyperdrive/radar`
-- **Agent Skill Guide:** [radar.hyperdrive.build/SKILL.md](https://radar.hyperdrive.build/SKILL.md)
-- **Methodology:** [radar.hyperdrive.build/method](https://radar.hyperdrive.build/method)
+- **Agent Skill Guide:** [appstoreradar.com/SKILL.md](https://appstoreradar.com/SKILL.md)
+- **Methodology:** [appstoreradar.com/method](https://appstoreradar.com/method)
 
 ## Quick Connect (Zero Install)
 
 ### Claude Code
 ```bash
-claude mcp add --transport http radar https://radar.hyperdrive.build/mcp
+claude mcp add --transport http radar https://appstoreradar.com/mcp
 ```
 
 ### Codex (`~/.codex/config.toml`)
 ```toml
 [mcp_servers.radar]
-url = "https://radar.hyperdrive.build/mcp"
+url = "https://appstoreradar.com/mcp"
 ```
 
 ### Cursor / MCP JSON Config
@@ -26,17 +26,17 @@ url = "https://radar.hyperdrive.build/mcp"
 {
   "mcpServers": {
     "radar": {
-      "url": "https://radar.hyperdrive.build/mcp"
+      "url": "https://appstoreradar.com/mcp"
     }
   }
 }
 ```
 
 ### Local Stdio Mode (Live On-Demand Scans of Any App or Keyword)
-Apple rate-limits App Store RSS/search from cloud IPs, so running the lightweight local stdio wrapper lets your agent scan any arbitrary US App Store app ID or keyword live:
+Apple rate-limits App Store RSS/search from cloud IPs, so running the lightweight local stdio wrapper lets your agent scan any US App Store app ID or keyword live:
 
 ```bash
-curl -fsSLo ~/.local/share/radar-mcp.mjs https://radar.hyperdrive.build/radar-mcp.mjs
+curl -fsSLo ~/.local/share/radar-mcp.mjs https://appstoreradar.com/radar-mcp.mjs
 claude mcp add radar -- node ~/.local/share/radar-mcp.mjs
 ```
 
