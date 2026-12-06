@@ -1,3 +1,5 @@
+<p align="left"><a href="https://hyperdrive.build/"><img src="assets/hyperdrive-logo.png" alt="Hyperdrive" width="64" height="64" /></a></p>
+
 # Radar MCP — App Store Intelligence & Review Monitor
 
 Live US App Store review meltdown tracker, keyword competition scanner, and ASO intelligence for coding agents (**Claude Code**, **Codex**, **Cursor**, **Antigravity**, and any MCP client), built by **[Hyperdrive](https://hyperdrive.build/)**.
