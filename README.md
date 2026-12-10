@@ -2,6 +2,8 @@
 
 # Radar MCP — App Store Intelligence & Review Monitor
 
+[![Radar MCP connector](https://glama.ai/mcp/connectors/build.hyperdrive/radar/badges/score.svg)](https://glama.ai/mcp/connectors/build.hyperdrive/radar)
+
 Live US App Store review meltdown tracker, keyword competition scanner, and ASO intelligence for coding agents (**Claude Code**, **Codex**, **Cursor**, **Antigravity**, and any MCP client), built by **[Hyperdrive](https://hyperdrive.build/)**.
 
 - **Web Index:** [appstoreradar.com](https://appstoreradar.com/)
