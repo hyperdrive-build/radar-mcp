@@ -53,6 +53,14 @@ claude mcp add radar -- node ~/.local/share/radar-mcp.mjs
 | `get_app_dossier` | Full complaint breakdown (verbatim 1–2★ excerpts), IAP pricing ladder, ASO pack, and build prompt for an app. |
 | `scan_keyword` | Top 10 US App Store results, weakness breakdown, autocomplete hints, #1's complaints, and ASO pack for a keyword. |
 
+## More from Hyperdrive (Local-First Tools, CLI & MCP)
+
+[![UGCam Slides · npx ugcam-slides](https://img.shields.io/badge/UGCam%20Slides-npx%20ugcam--slides-111111?style=flat&logo=tiktok&logoColor=white)](https://getugcam.com/slides/?utm_source=github&utm_medium=readme_badge&utm_campaign=ugcam_slides) [![Official MCP Registry · 39 Servers](https://img.shields.io/badge/Official%20MCP%20Registry-39%20Live%20Servers-0f766e?style=flat)](https://registry.modelcontextprotocol.io/v0/servers?search=hyperdrive-build) [![skills.sh · 45 Agent Skills](https://img.shields.io/badge/skills.sh-45%20Agent%20Skills-1d4ed8?style=flat)](https://github.com/hyperdrive-build/.github#agent-skills-skillssh--45-installable-skills)
+
+- **[UGCam Slides](https://getugcam.com/slides/?utm_source=github&utm_medium=readme&utm_campaign=ugcam_slides)** — Turn any product pitch or App Store URL into a 6-slide 1080×1920 TikTok Photo Mode & Instagram Reels carousel locally via browser studio or `npx -y ugcam-slides mcp` ([`io.github.hyperdrive-build/ugcam-slides`](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.hyperdrive-build/ugcam-slides)).
+- **45 Agent Skills (`skills.sh`):** `npx skills add hyperdrive-build/.github` — install any Hyperdrive skill into Claude Code, Codex, or Cursor in one command.
+- **39 Official Streamable HTTP MCP Servers:** Browse the full zero-auth catalog at [`github.com/hyperdrive-build`](https://github.com/hyperdrive-build).
+
 ## License
 
 MIT — © Hyperdrive ([hyperdrive.build](https://hyperdrive.build/))
