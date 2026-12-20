@@ -7,6 +7,7 @@
 Live US App Store review meltdown tracker, keyword competition scanner, and ASO intelligence for coding agents (**Claude Code**, **Codex**, **Cursor**, **Antigravity**, and any MCP client), built by **[Hyperdrive](https://hyperdrive.build/)**.
 
 - **Web Index:** [appstoreradar.com](https://appstoreradar.com/)
+- **Free ASO Keyword Popularity & 100-Char Packer (Zero Login):** [appstoreradar.com/tools/keyword-packer/](https://appstoreradar.com/tools/keyword-packer/) — Search 8,171 official US Apple Search Ads terms across 16 App Store categories & pack Apple's 100-byte keyword field locally
 - **Streamable HTTP MCP Endpoint:** `https://appstoreradar.com/mcp`
 - **Official MCP Registry:** `build.hyperdrive/radar`
 - **Agent Skill Guide:** [appstoreradar.com/SKILL.md](https://appstoreradar.com/SKILL.md)
